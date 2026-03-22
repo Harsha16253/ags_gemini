@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+python-dotenv
+google-generativeai
+PyPDF2
+python-docx
+pillow
+paddleocr
+pdf2image
+openpyxl
+python-pptx
+pytesseract
+pptx
